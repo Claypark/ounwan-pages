@@ -88,6 +88,13 @@
                 <li>수집 목적: 서비스 최적화 및 오류 진단</li>
             </ul>
         </li>
+        <li><strong>결제 확인 정보</strong>
+            <ul>
+                <li>사주·궁합 풀이 이용권을 살 때 구매 영수증(결제 번호, 상품, 스토어 구매 증표)을 서버로 보내 스토어에 진짜 결제인지 확인하고, 그 결과를 기록합니다. 카드 번호 등 결제 정보는 받지 않습니다.</li>
+                <li>위조 영수증 같은 부정 결제가 확인되면 그 요청의 접속 IP 주소와 기기 정보(앱이 보내는 접속 정보)를 기록합니다.</li>
+                <li>수집 목적: 이용권 지급, 부정 이용 확인과 대응</li>
+            </ul>
+        </li>
         <li><strong>푸시 알림 토큰</strong>
             <ul>
                 <li>수집 목적: 매일 아침 운세 알림 발송</li>
@@ -102,6 +109,8 @@
         <li>계정 정보: 회원 탈퇴 시까지</li>
         <li>운세 이용 기록: 회원 탈퇴 시까지</li>
         <li>푸시 토큰: 서비스 이용 기간</li>
+        <li>결제 확인 기록: 결제 분쟁과 부정 이용 대응을 위해 최대 5년</li>
+        <li>부정 이용 확인을 위한 접속 기록: 1년(분쟁이나 조치가 진행 중이면 끝날 때까지)</li>
     </ul>
     <p>회원 탈퇴 또는 앱 삭제 시 기기에 저장된 모든 정보는 삭제됩니다.</p>
 
@@ -119,6 +128,12 @@
             <ul>
                 <li>용도: 인증(Google 로그인), 데이터 저장(Firestore), 푸시 알림</li>
                 <li><a href="https://policies.google.com/privacy" target="_blank">개인정보처리방침</a></li>
+            </ul>
+        </li>
+        <li><strong>Supabase</strong>
+            <ul>
+                <li>용도: 결제 확인 기록·부정 이용 기록 저장(공용 서버)</li>
+                <li><a href="https://supabase.com/privacy" target="_blank">개인정보처리방침</a></li>
             </ul>
         </li>
         <li><strong>OpenAI API</strong>
@@ -148,13 +163,13 @@
 
     <h2>6. 개인정보 보호책임자</h2>
     <p>앱의 개인정보 관련 문의사항은 아래로 연락해주세요:</p>
-    <p>이메일: <a href="mailto:claypark12@gmail.com">claypark12@gmail.com</a></p>
+    <p>이메일: <a href="mailto:clpak@clpak.dev">clpak@clpak.dev</a></p>
 
     <h2>7. 방침의 변경</h2>
     <p>본 방침은 변경될 수 있으며, 변경 시 앱 내 공지를 통해 안내됩니다.</p>
 
     <div class="footer">
-        시행일: 2026년 2월 13일<br>
+        시행일: 2026년 12월 16일<br>
         &copy; 2026 오운완
     </div>
 
